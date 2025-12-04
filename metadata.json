@@ -1,0 +1,7 @@
+{
+  "name": "ZenParticles - Kinetic 3D System",
+  "description": "A premium, real-time interactive particle system controlled by hand gestures. Uses computer vision to manipulate 3D geometry.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
